@@ -1,5 +1,5 @@
 context:
-  version: "2.3.5"
+  version: "2.4.0"
 
 package:
   name: cc-plugin-wcrp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cc-plugin-wcrp/cc_plugin_wcrp-${{ version }}.tar.gz
-  sha256: 72660fac11112a22be2c64e07d21d3cad4c17ef8e1d71e9cc9573ffab3c0feb6
+  sha256: b4d74711db1ebdd2930709cc1519550c492c9e1e074bc000a7fd0b3fc0657b3f
 
 build:
   noarch: python
