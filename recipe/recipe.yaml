@@ -1,5 +1,5 @@
 context:
-  version: "2.3.5"
+  version: "2.4.0"
 
 package:
   name: cc-plugin-wcrp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cc-plugin-wcrp/cc_plugin_wcrp-${{ version }}.tar.gz
-  sha256: 72660fac11112a22be2c64e07d21d3cad4c17ef8e1d71e9cc9573ffab3c0feb6
+  sha256: b4d74711db1ebdd2930709cc1519550c492c9e1e074bc000a7fd0b3fc0657b3f
 
 build:
   noarch: python
@@ -18,18 +18,19 @@ requirements:
   host:
     - python ${{ python_min }}.*
     - pip
-    - setuptools >=42
+    - setuptools >=77
     - setuptools-scm >=3.4
     - wheel
   run:
     - python >=${{ python_min }}
-    - compliance-checker >=5.1.2
+    - compliance-checker ==6.1.0
+    - packaging
     - netcdf4
     - cftime
     - toml
-    - esgvoc
+    - esgvoc >=7.1.0
     - pooch
-    - pyfive >=1.1.1
+    - pyfive >=1.3.0
     - pydantic >=2.12.5
 
 tests:
@@ -45,7 +46,7 @@ tests:
 about:
   homepage: https://github.com/ESGF/cc-plugin-wcrp
   summary: Compliance Checker plugins for WCRP project specifications
-  license: Apache-2.0
+  license: CECILL-C
   license_file: LICENSE
   repository: https://github.com/ESGF/cc-plugin-wcrp
 
